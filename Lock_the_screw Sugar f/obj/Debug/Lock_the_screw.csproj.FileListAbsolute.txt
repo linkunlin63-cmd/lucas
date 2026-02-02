@@ -1,0 +1,138 @@
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe.config
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.pdb
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\bin\Debug\HslCommunication.dll
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\bin\Debug\SqlSugar.dll
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\bin\Debug\HslCommunication.xml
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Form1.resources
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Properties.Resources.resources
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CopyComplete
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.exe
+C:\Users\Administrator\Desktop\锁螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.pdb
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe.config
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.pdb
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\bin\Debug\HslCommunication.dll
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.dll
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\bin\Debug\SqlSugar.dll
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\bin\Debug\HslCommunication.xml
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.xml
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Form1.resources
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Properties.Resources.resources
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.GenerateResource.cache
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CoreCompileInputs.cache
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CopyComplete
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.exe
+D:\vs林坤\螺丝机\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.pdb
+D:\0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe.config
+D:\0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe
+D:\0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.pdb
+D:\0528641\Lock_the_screw Sugar f\bin\Debug\HslCommunication.dll
+D:\0528641\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.dll
+D:\0528641\Lock_the_screw Sugar f\bin\Debug\SqlSugar.dll
+D:\0528641\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\0528641\Lock_the_screw Sugar f\bin\Debug\HslCommunication.xml
+D:\0528641\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.xml
+D:\0528641\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Form1.resources
+D:\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Properties.Resources.resources
+D:\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.GenerateResource.cache
+D:\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CoreCompileInputs.cache
+D:\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CopyComplete
+D:\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.exe
+D:\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.pdb
+D:\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.AssemblyReference.cache
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe.config
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.pdb
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\bin\Debug\HslCommunication.dll
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.dll
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\bin\Debug\SqlSugar.dll
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\bin\Debug\HslCommunication.xml
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.xml
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Form1.resources
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Properties.Resources.resources
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.GenerateResource.cache
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CoreCompileInputs.cache
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CopyComplete
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.exe
+D:\vs林坤\螺丝机\0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.pdb
+D:\0528641\j0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe.config
+D:\0528641\j0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe
+D:\0528641\j0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.pdb
+D:\0528641\j0528641\Lock_the_screw Sugar f\bin\Debug\HslCommunication.dll
+D:\0528641\j0528641\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.dll
+D:\0528641\j0528641\Lock_the_screw Sugar f\bin\Debug\SqlSugar.dll
+D:\0528641\j0528641\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\0528641\j0528641\Lock_the_screw Sugar f\bin\Debug\HslCommunication.xml
+D:\0528641\j0528641\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.xml
+D:\0528641\j0528641\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\0528641\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Form1.resources
+D:\0528641\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Properties.Resources.resources
+D:\0528641\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.GenerateResource.cache
+D:\0528641\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CoreCompileInputs.cache
+D:\0528641\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CopyComplete
+D:\0528641\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.exe
+D:\0528641\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.pdb
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe.config
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.pdb
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\bin\Debug\HslCommunication.dll
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.dll
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\bin\Debug\SqlSugar.dll
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\bin\Debug\HslCommunication.xml
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.xml
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Form1.resources
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Properties.Resources.resources
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.GenerateResource.cache
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CoreCompileInputs.cache
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CopyComplete
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.exe
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.pdb
+D:\vs林坤\螺丝机\j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csprojAssemblyReference.cache
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe.config
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.pdb
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\bin\Debug\HslCommunication.dll
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\bin\Debug\SqlSugar.dll
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\bin\Debug\HslCommunication.xml
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Form1.resources
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Properties.Resources.resources
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CopyComplete
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.exe
+C:\Users\Administrator\Desktop\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.pdb
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe.config
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.exe
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\bin\Debug\Lock_the_screw.pdb
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\bin\Debug\HslCommunication.dll
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.dll
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\bin\Debug\SqlSugar.dll
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\bin\Debug\HslCommunication.xml
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\bin\Debug\Newtonsoft.Json.xml
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Form1.resources
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.Properties.Resources.resources
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.GenerateResource.cache
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CoreCompileInputs.cache
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.csproj.CopyComplete
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.exe
+D:\vs林坤\螺丝机\new j0528641\Lock_the_screw Sugar f\obj\Debug\Lock_the_screw.pdb
